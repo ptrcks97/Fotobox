@@ -1,0 +1,21 @@
+{
+  "remote_host_env": "FOTOBOX_REMOTE_HOST",
+  "ssh_identity_file_env": "FOTOBOX_SSH_IDENTITY_FILE",
+  "frame_interval": 5,
+  "mask_crop_percent": 0.0,
+  "data_directories": {
+    "videos": "data/videos",
+    "raw_images": "data/raw_images",
+    "images": "data/images",
+    "masks": "data/masks",
+    "sparse": "data/sparse"
+  },
+  "outputs": {
+    "database": "data/database.db"
+  },
+  "scripts": {
+    "windows_colmap": "scripts/run_colmap_windows.ps1",
+    "apple_colmap": "scripts/run_colmap_apple.bash",
+    "gaussian_splatting": "scripts/gaussian_splatting.ps1"
+  }
+}
